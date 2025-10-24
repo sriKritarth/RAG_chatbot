@@ -6,6 +6,7 @@ langchain_groq
 ipykernel
 langchain_huggingface
 streamlit
-faiss-cpu
+pinecone
 pypdf
 langgraph
+fastapi
